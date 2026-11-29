@@ -120,13 +120,6 @@ let
           hash = "sha256-/eqUZLFbDtdXsG/Q24UIe9pyRoS4DxXW0hAQxyq2Qco=";
         })
 
-        # libstore: read stderr while waiting for authentication, so the ssh banner
-        # shows up before you touch your yubikey and not after
-        # rebased from <https://gerrit.lix.systems/c/lix/+/6609/9>: dropped the
-        # legacy-ssh-store.cc hunks (that store is gone) and fixed flushLine
-        # touching recentStderr after it's reset
-        ./patches/libstore-read-ssh-stderr-during-auth.patch
-
         # build failure on master
         (pkgs.fetchpatch2 {
           url = "https://raw.githubusercontent.com/NixOS/nixpkgs/refs/heads/master/pkgs/tools/package-management/lix/lix-rs-tests-whole-archive.patch";
