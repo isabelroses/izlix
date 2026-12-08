@@ -99,13 +99,6 @@ let
           hash = "sha256-tIQKeofxxBVIesPUotcUjGbyc22SDRI+7u+bHaSEhTY=";
         })
 
-        # legacy/nix-shell: do not run shellHook at shebang time
-        # <https://gerrit.lix.systems/c/lix/+/6208>
-        (pkgs.fetchpatch2 {
-          url = "https://gerrit.lix.systems/changes/lix~6208/revisions/1/patch?download&raw";
-          hash = "sha256-u+uPITCgPhJb7K0YST/j1YheiN8Y0fngbP1dXyc4AA4=";
-        })
-
         # don't error on --arg/--argstr when using -f/--expr instead of a flake
         # <https://gerrit.lix.systems/c/lix/+/2609>
         (pkgs.fetchpatch2 {
