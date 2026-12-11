@@ -7,14 +7,14 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "lix-source-info";
-  version = "2.96.0-unstable-2026-12-09";
+  version = "2.96.0-unstable-2026-12-10";
 
   # ideally we want to fetch from gitea, but they seem to have their atom file disabled
   src = fetchFromGitHub {
     owner = "lix-project";
     repo = "lix";
-    rev = "5ec6cf3ac9003195836d0b71680856ebea7c78b7";
-    hash = "sha256-gYGnYR0DLYV8Elb8BlOjN0ppBmQjIskMV5MJtT9d89o=";
+    rev = "18d2b566ec084ec6363c4cc32a49f2a5d245f41d";
+    hash = "sha256-euBrjwCVp8NL5vUdnuvrU9JVHjE/CBqwy6cCM0CJmrI=";
   };
 
   cargoDeps = rustPlatform.fetchCargoVendor {
