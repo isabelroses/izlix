@@ -13,8 +13,8 @@ stdenv.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "lix-project";
     repo = "lix";
-    rev = "cf93e375c154b1a6d51954401d2a320a34cbabfd";
-    hash = "sha256-Zuq/BCMLrHsOMUYUYaP+qeOjtUCIkRmhp92qm49U8Ww=";
+    rev = "cf4ca76e45f62b9ca9c736fde89fb12ba868e8a1";
+    hash = "sha256-H7M9DYlqTLC5l6Tb50syXQ4wRmn4KmUtwhrE7gRlYXU=";
   };
 
   cargoDeps = rustPlatform.fetchCargoVendor {
