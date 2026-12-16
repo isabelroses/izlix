@@ -81,8 +81,8 @@ let
           hash = "sha256-4lI8TqVogFZ1nZZpLgp3hKY2fCd1oyYT+dFMK4N0Gy8=";
         })
 
-        # gc surfaces paths it failed to delete (with a macOS TCC hint) and counts
-        # deleted paths accurately. this is a stack, so order matters
+        # resilient recursive deletion, with macOS TCC protection hints.
+        # this is a stack, so order matters
         # <https://gerrit.lix.systems/c/lix/+/6546>
         (pkgs.fetchpatch2 {
           url = "https://gerrit.lix.systems/changes/lix~6546/revisions/1/patch?download&raw";
@@ -93,24 +93,12 @@ let
           url = "https://gerrit.lix.systems/changes/lix~6547/revisions/1/patch?download&raw";
           hash = "sha256-sibERP1I3vARjSyIWeoF69AjEIMYL0aKqztr4c5TvZ8=";
         })
-        # <https://gerrit.lix.systems/c/lix/+/6548>
-        (pkgs.fetchpatch2 {
-          url = "https://gerrit.lix.systems/changes/lix~6548/revisions/1/patch?download&raw";
-          hash = "sha256-tIQKeofxxBVIesPUotcUjGbyc22SDRI+7u+bHaSEhTY=";
-        })
 
         # don't error on --arg/--argstr when using -f/--expr instead of a flake
         # <https://gerrit.lix.systems/c/lix/+/2609>
         (pkgs.fetchpatch2 {
           url = "https://gerrit.lix.systems/changes/lix~2609/revisions/1/patch?download&raw";
           hash = "sha256-DHGfyDsoPTjjtqJQu5BEpKzd5GaSEwx9eKFxSubjMnQ=";
-        })
-
-        # libstore: propagate auto-GC failures to waiters
-        # <https://gerrit.lix.systems/c/lix/+/6812>
-        (pkgs.fetchpatch2 {
-          url = "https://gerrit.lix.systems/changes/lix~6812/revisions/1/patch?download&raw";
-          hash = "sha256-/eqUZLFbDtdXsG/Q24UIe9pyRoS4DxXW0hAQxyq2Qco=";
         })
 
         # build failure on master
